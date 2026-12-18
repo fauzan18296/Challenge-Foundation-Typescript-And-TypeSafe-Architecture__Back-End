@@ -5,7 +5,7 @@ import  {UserRole, type CreateUser} from "../types/formInputTypes.ts";
 export const typeRequireUserRole = ( req:Request, res:Response, next:NextFunction  ) => {
     const userRole:CreateUser = req.body;
     
-    if (!userRole || userRole.role ) {  
+    if (!userRole || !userRole.role ) {  
     return res.status(400).json({
         message: 'Data user atau role tidak ditemukan di request body.',
     });
