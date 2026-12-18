@@ -1,5 +1,5 @@
 import type { Request, Response } from "express"
-import { insertUserModel } from "../models/userModel.js"
+import { insertUserModel } from "../models/userModel.ts"
 
 const insertDataUser = async (req:Request, res:Response): Promise<void> => {
     const bodyRequest  = req.body

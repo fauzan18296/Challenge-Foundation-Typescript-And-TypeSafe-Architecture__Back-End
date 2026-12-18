@@ -1,4 +1,4 @@
-import { number, string } from "ts-app-env";
+import { number } from "ts-app-env";
 
 // Declare Config Types Of Envirotnment Variables
 export const appENV = {

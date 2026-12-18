@@ -40,6 +40,8 @@
     "noUncheckedSideEffectImports": false,
     "moduleDetection": "auto",
     "skipLibCheck": false,
+    "allowImportingTsExtensions": true,
+    "noEmit": true
   },
   "include": ["src/**/*", "src/index.ts"],
   "exclude": ["node_modules", "dist"]

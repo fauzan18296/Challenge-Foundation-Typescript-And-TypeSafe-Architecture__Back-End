@@ -1,5 +1,5 @@
 import { db } from "../config/database.js"
-import type { FormDbUser as formDb, CreateUser as inputUser } from "../types/formInputTypes.js"
+import type { FormDbUser as formDb, CreateUser as inputUser } from "../types/formInputTypes.ts"
 
 // Omit<FormInputUser, "id"> -> Body parameter untuk membuat data baru (tanpa id)
 export const insertUserModel = (body: inputUser):formDb => { 

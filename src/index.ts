@@ -1,8 +1,8 @@
 import type { Express } from "express";
 import "dotenv/config";
 import express from "express";
-import { env } from "./config/envConfig.js";
-import userRoute from "./routes/userRoute.js"
+import { env } from "./config/envConfig.ts";
+import userRoute from "./routes/userRoute.ts";
 
 const app:Express = express();
 const PORT:number = env.PORT;
