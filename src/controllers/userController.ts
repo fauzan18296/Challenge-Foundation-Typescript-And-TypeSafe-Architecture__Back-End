@@ -1,10 +1,10 @@
 import type { Request, Response } from "express"
 import { insertUserModel } from "../models/userModel.ts"
 
-const insertDataUser = async (req:Request, res:Response): Promise<void> => {
+const insertDataUser = async (req:Request, res:Response): Promise<void | Response> => {
     const bodyRequest  = req.body
     if (!bodyRequest.nama || !bodyRequest.email || !bodyRequest.usia || !bodyRequest.role) {
-        res.status(400).json({
+        return res.status(400).json({
             message: "Data yang anda masukan salah",
             data: null
         })
